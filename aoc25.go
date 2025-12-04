@@ -9,7 +9,8 @@ import (
 func main() {
 	// day1()
 	// day2()
-	day3()
+	// day3()
+	day4()
 }
 
 func LoadInput(day int) []string {
@@ -22,4 +23,8 @@ func LoadInput(day int) []string {
 	}
 
 	return lines
+}
+
+type Pos struct {
+	X, Y int
 }
